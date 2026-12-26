@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the working paper and its original data sources."
+title: "Economic Growth and Youth Unemployment: A Descriptive Cross-Country Analysis of Okun’s Law"
+type: dataset
+authors:
+  - family-names: Awuah
+    given-names: Eugene Kwesi
+version: "1.0"
+preferred-citation:
+  type: unpublished
+  title: "Economic Growth and Youth Unemployment: A Descriptive Cross-Country Analysis of Okun’s Law"
+  authors:
+    - family-names: Awuah
+      given-names: Eugene Kwesi
+  year: 2026
+  notes: "Independent working paper (not peer-reviewed)."

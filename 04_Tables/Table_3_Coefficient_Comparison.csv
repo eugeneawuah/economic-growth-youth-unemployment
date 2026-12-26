@@ -1,0 +1,16 @@
+
+="",="(1)",="(2)",="(3)"
+="",="Youth",="Overall",="Difference"
+
+="Real GDP growth (%)",="-0.0844***",="-0.0418***",="-0.0426***"
+="",="(0.0227)",="(0.0114)",="(0.0115)"
+
+="Economy fixed effects",="Yes",="Yes",="Yes"
+="Year fixed effects",="Yes",="Yes",="Yes"
+="Observations",="2735",="2735",="2735"
+="Economies",="186",="186",="186"
+="Within R-squared",="0.1865",="0.2010",="0.1329"
+
+="Standard errors in parentheses"
+="Coefficient equality test: p-value = 0.0003."
+="* p<0.10, ** p<0.05, *** p<0.01"
